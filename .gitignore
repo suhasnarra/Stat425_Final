@@ -1,0 +1,15 @@
+# Big Data Bowl data (not redistributed; see README: Data) and everything built from it
+data/
+
+# Model fits: chain CSVs (~360 MB per fit) and fit objects
+models/
+
+# Compiled Stan model (machine-specific binary; cmdstanr compiles it on first use)
+stan/*
+!stan/*.stan
+
+# OS / R session files
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
