@@ -44,7 +44,7 @@ Run every command from the repository root.
    Rscript scripts/01_build_model_data.R
    ```
 
-4. Fit the rookie-season and later-season models (the last argument is threads per chain):
+4. Fit the rookie-season and later-season models (the last argument is threads per chain, this step may take upwards of 20 hours):
 
    ```bash
    Rscript scripts/02_fit_translation.R rookie 3
