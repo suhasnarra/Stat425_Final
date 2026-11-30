@@ -36,13 +36,15 @@ Run every command from the repository root.
    `game_tracking_2024.csv`, `game_tracking_2025.csv`, `player_play.csv`, `players.csv`,
    `player_career_successes.csv`.
 
-2. Build the model data:
+   You may need to combine weekly game tracking data into seasonal data independently. 
+
+3. Build the model data:
 
    ```bash
    Rscript scripts/01_build_model_data.R
    ```
 
-3. Fit the rookie-season and later-season models (the last argument is threads per chain):
+4. Fit the rookie-season and later-season models (the last argument is threads per chain):
 
    ```bash
    Rscript scripts/02_fit_translation.R rookie 3
@@ -52,7 +54,7 @@ Run every command from the repository root.
    Rscript scripts/02_fit_translation.R later 3
    ```
 
-4. Make the results tables (written to `results/`):
+5. Make the results tables (written to `results/`):
 
    ```bash
    Rscript scripts/03_results.R
